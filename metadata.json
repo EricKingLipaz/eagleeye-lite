@@ -1,0 +1,8 @@
+
+{
+  "name": "EagleEye Lite",
+  "description": "A high-performance security guard dashboard for vehicle logging, OCR scanning, and shift reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

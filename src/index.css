@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0d7ff2;
+  --color-vibrant-teal: #36b8a6;
+  --color-safety-orange: #e86a44;
+  --color-background-dark: #101922;
+  --font-family-sans: 'Outfit', sans-serif;
+}
+
+body {
+  @apply font-sans;
+  background-color: var(--color-background-dark);
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1;
+}
